@@ -1,0 +1,158 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.header {
+    /* width: 100%; - в прошлом проекте было так прописано, узнать почему так */
+    background-color: #4694DC;
+    padding-block: 122px;
+}
+
+.company__container {
+    max-width: 1128px;
+    margin: auto;
+}
+
+.company__name {
+    font-size: 56px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 48px;
+}
+
+.company__text {
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 24px;
+    color: #FFFFFF;
+    max-width: 437px;
+    margin-bottom: 48px;
+    opacity: 70%;
+}
+
+.company__button {
+    display: inline-block;
+    padding: 18px 40px;
+    background-color: #FFFFFF;
+    color: #000000;
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 24px;
+}
+
+a {
+    text-decoration: none;
+}
+
+main {
+    background-color: #FFFAFA;
+}
+
+.services {
+    padding-block: 100px;
+}
+
+.services__container, .members__container {
+    max-width: 888px;
+    margin: auto;
+}
+
+.services__content, .members__content {
+    padding-bottom: 122px;
+    max-width: 465px;
+    text-align: center;
+    margin: auto;
+}
+
+.services__title, .members__title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3.3px;
+    color: #000000;
+    margin-bottom: 24px;
+}
+
+.services__text, .members__text {
+    font-size: 16px;
+    /* font-weight: 400; */
+    letter-spacing: 4%;
+    line-height: 24px;
+    color: #9CA3AF;
+}
+
+.services__names {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    /* align-items: center; */
+    /* padding-bottom: 33px; */
+}
+
+.services__names-item {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 280px;
+    height: 120px;
+    justify-content: space-between;
+    /* gap: 33px; */
+}
+
+.services__image {
+    /* display: flex; */
+    align-self: center;
+}
+
+.services__name {
+    font-size: 16px;
+    /* font-weight: 400; */
+    color: #9CA3AF;
+}
+
+.members {
+    padding-block: 60px;
+}
+
+.members__content {
+    padding-bottom: 80px;
+}
+
+.members__people {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px
+}
+
+.members__people-item {
+    display: flex;
+    background-color: #FFFFFF;
+    border-radius: 11px;
+    width: 260px;
+    height: 76px;
+    padding: 20px;
+}
+
+.people__image {
+    align-self: flex-start;
+    padding-right: 8px;
+}
+
+.people__text-title {
+    font-size: 12px;
+    font-weight: 500;
+    /* line-height: 26px; */
+    color: #000000;
+}
+
+.people__text-desc {
+    font-size: 11px;
+    font-weight: italic;
+    line-height: 26px;
+    color: #9CA3AF;
+}
